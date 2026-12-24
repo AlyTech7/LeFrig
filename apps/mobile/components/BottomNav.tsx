@@ -7,6 +7,7 @@ import { AppIcon, type FeatherIconName } from '@/components/AppIcon';
 import { SoftPressable } from '@/components/ui/SoftPressable';
 import { useT } from '@/lib/locale';
 import { elevation, pressScale } from '@/lib/motion';
+import { absoluteFill } from '@/lib/layout';
 import { theme } from '@/lib/theme';
 import { fonts } from '@/lib/ui';
 
@@ -123,7 +124,7 @@ const styles = StyleSheet.create({
     borderTopColor: theme.border,
   },
   bgFill: {
-    ...StyleSheet.absoluteFillObject,
+    ...absoluteFill,
   },
   bgFillIos: {
     backgroundColor: 'rgba(250,248,244,0.55)',

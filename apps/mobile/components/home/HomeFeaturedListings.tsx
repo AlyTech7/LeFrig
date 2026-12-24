@@ -8,6 +8,7 @@ import { SoftPressable } from '@/components/ui/SoftPressable';
 import { API_URL } from '@/lib/api';
 import { useT } from '@/lib/locale';
 import { pressScale } from '@/lib/motion';
+import { absoluteFill } from '@/lib/layout';
 import { theme, radii } from '@/lib/theme';
 import { fonts } from '@/lib/ui';
 
@@ -93,13 +94,13 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     backgroundColor: theme.canvasSoft,
   },
-  heroImage: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' },
+  heroImage: { ...absoluteFill, width: '100%', height: '100%' },
   heroPlaceholder: {
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: 'rgba(45,138,98,0.08)',
   },
-  heroGrad: { ...StyleSheet.absoluteFillObject },
+  heroGrad: { ...absoluteFill },
   heroCopy: { position: 'absolute', left: 16, right: 16, bottom: 16 },
   heroTitle: {
     fontFamily: fonts.display,

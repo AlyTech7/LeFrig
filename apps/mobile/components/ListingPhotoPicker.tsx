@@ -1,6 +1,7 @@
 import { View, Text, StyleSheet, Pressable, Image, ActivityIndicator, ScrollView } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 import { AppIcon } from './AppIcon';
+import { absoluteFill } from '@/lib/layout';
 import { theme, radii } from '@/lib/theme';
 import { MAX_IMAGES } from '@/lib/image-prep';
 import { useT } from '@/lib/locale';
@@ -114,7 +115,7 @@ const styles = StyleSheet.create({
   thumbWrap: { width: 96, height: 96, borderRadius: radii.md, overflow: 'hidden', position: 'relative' },
   thumb: { width: '100%', height: '100%' },
   overlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...absoluteFill,
     backgroundColor: 'rgba(0,0,0,0.45)',
     alignItems: 'center',
     justifyContent: 'center',

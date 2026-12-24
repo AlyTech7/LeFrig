@@ -28,6 +28,7 @@ import {
 import type { ListingSummary } from '@lefrig/shared';
 import { API_URL, demoListingsPage, fetchWithMeta, mapListingsResponse } from '@/lib/api';
 import { pickLabel, pickName } from '@/lib/bilingual';
+import { absoluteFill } from '@/lib/layout';
 import { useLocale, useT } from '@/lib/locale';
 import { theme, radii } from '@/lib/theme';
 import { fonts, space } from '@/lib/ui';
@@ -992,7 +993,7 @@ const styles = StyleSheet.create({
   emptyBtnText: { fontFamily: fonts.bodyBold, fontSize: 14, color: theme.dune },
 
   sheetRoot: { flex: 1, justifyContent: 'flex-end' },
-  sheetBackdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: theme.scrim },
+  sheetBackdrop: { ...absoluteFill, backgroundColor: theme.scrim },
   sheet: {
     backgroundColor: theme.canvas,
     borderTopLeftRadius: 24,

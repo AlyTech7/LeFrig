@@ -13,6 +13,7 @@ import type { CampSummary } from '@lefrig/shared';
 import { AppIcon } from '@/components/AppIcon';
 import { pickName } from '@/lib/bilingual';
 import { useLocale, useT } from '@/lib/locale';
+import { absoluteFill } from '@/lib/layout';
 import { theme, radii } from '@/lib/theme';
 import { fonts, space } from '@/lib/ui';
 
@@ -124,7 +125,7 @@ export function CampPickerSheet({ visible, title, camps, selectedId, onSelect, o
 
 const styles = StyleSheet.create({
   root: { flex: 1, justifyContent: 'flex-end' },
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: theme.scrim },
+  backdrop: { ...absoluteFill, backgroundColor: theme.scrim },
   sheet: {
     backgroundColor: theme.canvas,
     borderTopLeftRadius: 24,

@@ -13,6 +13,7 @@ import type { AttributeFieldOption } from '@lefrig/shared';
 import { AppIcon } from '@/components/AppIcon';
 import { pickLabel } from '@/lib/bilingual';
 import { useLocale, useT } from '@/lib/locale';
+import { absoluteFill } from '@/lib/layout';
 import { theme, radii } from '@/lib/theme';
 import { fonts, space } from '@/lib/ui';
 
@@ -153,7 +154,7 @@ const styles = StyleSheet.create({
   triggerText: { flex: 1, fontSize: 16, color: theme.ink, fontFamily: fonts.body },
   triggerPlaceholder: { color: theme.inkSoft },
   modalRoot: { flex: 1, justifyContent: 'flex-end' },
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(28, 24, 20, 0.35)' },
+  backdrop: { ...absoluteFill, backgroundColor: 'rgba(28, 24, 20, 0.35)' },
   sheet: {
     backgroundColor: theme.canvas,
     borderTopLeftRadius: 20,

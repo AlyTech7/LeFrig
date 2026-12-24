@@ -3,6 +3,7 @@ import { View, Image, Pressable, StyleSheet, ActivityIndicator, Text } from 'rea
 import * as ImagePicker from 'expo-image-picker';
 import { AppIcon } from '@/components/AppIcon';
 import { uploadListingImageFromUri } from '@/lib/uploads';
+import { absoluteFill } from '@/lib/layout';
 import { theme, radii } from '@/lib/theme';
 import { type as typo } from '@/lib/ui';
 import { useT } from '@/lib/locale';
@@ -81,7 +82,7 @@ const styles = StyleSheet.create({
   placeholder: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 8 },
   hint: { ...typo.caption, color: theme.dune },
   overlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...absoluteFill,
     backgroundColor: 'rgba(0,0,0,0.35)',
     alignItems: 'center',
     justifyContent: 'center',
